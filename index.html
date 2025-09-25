@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TasteBuds Restaurant — Delicious Food & Unforgettable Moments</title>
+<meta name="description" content="TasteBuds - family-friendly restaurant serving tasty dishes since 2005. Reserve a table or view our menu.">
+<meta property="og:title" content="TasteBuds Restaurant">
+<meta property="og:description" content="Delicious food & unforgettable moments. Reserve a table today!">
+<meta property="og:image" content="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="http://example.com/">
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/custom.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" class="light-mode">
+<nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" width="36" height="36" class="me-2" alt="TasteBuds Logo">
+      <span>TasteBuds</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto me-2">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center">
+        <button id="darkToggle" class="btn btn-outline-light btn-sm me-2">🌙</button>
+        <button class="btn btn-warning btn-sm" data-bs-toggle="modal" data-bs-target="#reserveModal">Reserve Table</button>
+      </div>
+    </div>
+  </div>
+</nav>
+<header id="hero" class="d-flex align-items-center text-center text-white vh-100">
+  <div class="overlay"></div>
+  <div class="container position-relative">
+    <h1 class="display-4 fw-bold">Welcome to TasteBuds</h1>
+    <p class="lead mb-4">Delicious food & unforgettable moments</p>
+    <a href="#menu" class="btn btn-warning btn-lg me-2">View Menu</a>
+    <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#reserveModal">Reserve Table</button>
+  </div>
+</header>
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h2>About Us</h2>
+        <p class="lead">TasteBuds has been serving happiness since 2005. We blend fresh ingredients, traditional techniques, and warm hospitality to create memorable meals.</p>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" class="img-fluid rounded" alt="Dining at TasteBuds">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="menu" class="py-5 bg-light">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2>Our Menu Highlights</h2>
+      <div aria-live="polite" id="specialContainer">
+        <span id="specialBadge">Today’s Special loading…</span>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/1109197/pexels-photo-1109197.jpeg" class="card-img-top" alt="BBQ Ribs">
+          <div class="card-body">
+            <h5 class="card-title">Salad</h5>
+            <p class="card-text">Fresh and Crunchy Veggies with lemon juice.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/718742/pexels-photo-718742.jpeg" class="card-img-top" alt="Grilled Chicken">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Chicken</h5>
+            <p class="card-text">Juicy grilled chicken with herbs & spices.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/1487511/pexels-photo-1487511.jpeg" class="card-img-top" alt="Pasta Alfredo">
+          <div class="card-body">
+            <h5 class="card-title">Pasta Alfredo</h5>
+            <p class="card-text">Creamy pasta with parmesan and fresh herbs.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src=https://images.pexels.com/photos/905847/pexels-photo-905847.jpeg class="card-img-top" alt="Cheese Pizza">
+          <div class="card-body">
+            <h5 class="card-title">Cheese Pizza</h5>
+            <p class="card-text">Classic cheese pizza with homemade tomato sauce.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/674574/pexels-photo-674574.jpeg" class="card-img-top" alt="Veg Platter">
+          <div class="card-body">
+            <h5 class="card-title">Veg Platter</h5>
+            <p class="card-text">A mix of fresh, healthy vegetables and dips.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/5638522/pexels-photo-5638522.jpeg" class="card-img-top" alt="Seafood Platter">
+          <div class="card-body">
+            <h5 class="card-title">Seafood Platter</h5>
+            <p class="card-text">Fresh seafood, grilled to perfection.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/1556688/pexels-photo-1556688.jpeg" class="card-img-top" alt="TasteBuds Burger">
+          <div class="card-body">
+            <h5 class="card-title">TasteBuds Burger</h5>
+            <p class="card-text">Juicy beef burger with cheese & lettuce.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100">
+          <img src="https://images.pexels.com/photos/1070850/pexels-photo-1070850.jpeg" class="card-img-top" alt="Chocolate Lava Cake">
+          <div class="card-body">
+            <h5 class="card-title">White Forest Cake</h5>
+            <p class="card-text">Rich chocolate cake with molten center.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="gallery" class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Gallery</h2>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/1566837/pexels-photo-1566837.jpeg" alt="Sushi or Asian Dish" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/1487511/pexels-photo-1487511.jpeg" alt="Rustic Dessert" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/1556688/pexels-photo-1556688.jpeg" alt="Gourmet Platter" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="Gourmet Platter" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/2673353/pexels-photo-2673353.jpeg" alt="Gourmet Platter" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="gallery-box">
+          <img src="https://images.pexels.com/photos/1059905/pexels-photo-1059905.jpeg" alt="Gourmet Salad" data-bs-toggle="modal" data-bs-target="#lightboxModal">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="modal fade" id="lightboxModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0 position-relative">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"></button>
+          <img id="lightboxImg" src="" alt="" class="img-fluid w-100 rounded">
+          <p id="lightboxCaption" class="mt-2 text-white small"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="testimonials" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-3 text-center">What Our Customers Say</h2>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <blockquote class="blockquote">
+            <p>"Best dining experience ever!"</p>
+            <footer class="blockquote-footer">John D.</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote">
+            <p>"The food is heavenly."</p>
+            <footer class="blockquote-footer">Priya S.</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote">
+            <p>"A must-visit for every foodie."</p>
+            <footer class="blockquote-footer">Ahmed K.</footer>
+          </footer>
+          </blockquote>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact & Location</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <p><strong>Address:</strong> 123 Food Street, Chennai</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Email:</strong> info@tastebuds.com</p>
+        <iframe src="https://maps.google.com/maps?q=Chennai&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" loading="lazy"></iframe>
+      </div>
+      <div class="col-md-6">
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" required minlength="3">
+            <div class="invalid-feedback">Please enter your name (min 3 chars).</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" required>
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" required minlength="10"></textarea>
+            <div class="invalid-feedback">Please enter a message (min 10 chars).</div>
+          </div>
+          <button type="submit" class="btn btn-dark">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="bg-dark text-white text-center py-3">
+  <p>© <span id="year"></span> TasteBuds | Follow us on 
+    <a href="#" class="text-warning">Instagram</a>, 
+    <a href="#" class="text-warning">Facebook</a>
+  </p>
+  <p>Opening Hours: Mon-Sun (10 AM - 11 PM)</p>
+</footer>
+<div class="modal fade" id="reserveModal" tabindex="-1">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <form id="reserveForm" novalidate>
+        <div class="modal-header">
+          <h5 class="modal-title">Reserve a Table</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3"><input type="text" class="form-control" placeholder="Name" required></div>
+          <div class="mb-3"><input type="tel" class="form-control" placeholder="Phone" required></div>
+          <div class="mb-3"><input type="datetime-local" class="form-control" required></div>
+          <div class="mb-3"><input type="number" class="form-control" placeholder="Party Size" min="1" max="20" required></div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-warning">Reserve</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
